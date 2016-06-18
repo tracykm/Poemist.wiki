@@ -10,8 +10,8 @@ install the gems:
 ```
 bundle install
 ```
-make sure PostgreSQL is running
-install dependencies
+**make sure PostgreSQL is running**  
+install dependencies  
 ```
 npm install
 ```
